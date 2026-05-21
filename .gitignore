@@ -1,0 +1,22 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local configurations & logs
+*.log
+config.txt
+watchlist.txt
+config_*.txt
+watchlist_*.txt
+log.txt
+
+# OS files
+.DS_Store
+Thumbs.db

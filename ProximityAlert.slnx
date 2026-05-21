@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProximityAlert.Loader/ProximityAlert.Loader.csproj" />
+  <Project Path="ProximityAlert/ProximityAlert.csproj" />
+</Solution>
